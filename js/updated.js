@@ -1,6 +1,9 @@
 function lastUpdated() {
-  u = "01-01-1970 ;P"
-  var u = new Date(document.lastModified)
-  document.getElementById('lastUpdated').innerHTML = u;
+  const modified = new Date(document.lastModified)
+  const formatted = new Intl.DateTimeFormat('en-GB', {
+    dateStyle: 'medium',
+    timeStyle: 'long',
+  }).format(modified);
+  document.getElementById('lastUpdated').innerHTML = formatted
 }
 window.onload = lastUpdated;
