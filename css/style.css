@@ -242,3 +242,12 @@ input:checked + .toggleButtonTxt{
     background-color: #3b3b3b;
     color: #00FFFF;
 }
+
+.center {
+    width: 80ch;
+    text-align: center;
+}
+.center p {
+    margin: 0px;
+    height: 0px;
+}
